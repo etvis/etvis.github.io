@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8"> 
+      <meta name="viewport" content="width=device-width, initial-scale=1"> 
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <title>ETVIS - 11th Workshop on Eye Tracking and Visualization</title> 
+      <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+      <link rel="stylesheet" href="style.css">
+      <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.0/jquery.min.js"></script> 
+      <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script> 
+   </head> 
+
+   <body> 
+   <!-- Navigation --> 
+   <nav class="navbar navbar-expand-md navbar-default navbar-fixed-top"> 
+      <div class="container-fluid"> 
+         <div class="navbar-header"> 
+            <button type="button" class="navbar-toggle navbar-toggle-right ml-auto float-xs-right" data-toggle="collapse" data-target="#navbarResponsive-1" aria-expanded="false" aria-controls="navbarResponsive-1"> 
+               <span class="navbar-togler-icon icon-bar"></span> 
+               <span class="navbar-togler-icon icon-bar"></span> 
+               <span class="navbar-togler-icon icon-bar"></span> 
+            </button> 
+            <!--
+            <a class="navbar-brand" style="padding-top: 5px" href="#"> 
+               <img src="img/etvis-logo-pink.png" width="64" alt="ETVIS logo in the navigation bar." style="padding-top: 0"> 
+            </a> 
+            -->
+         </div> 
+         <div class="collapse navbar-collapse topnav" id="navbarResponsive-1" style="max-height: 700px;">
+            <ul class="nav navbar-nav ml-auto"> 
+               <li class="nav-item"> 
+                  <a class="nav-link" href="#section-program">Program</a> 
+               </li> 
+               <li class="nav-item"> 
+                  <a class="nav-link" href="#section-keynote">Keynote</a> 
+               </li> 
+               <li class="nav-item"> 
+                  <a class="nav-link" href="#section-topics">Topics</a> 
+               </li> 
+               <li class="nav-item"> 
+                  <a class="nav-link" href="#section-submission">Submit</a> 
+               </li> 
+               <li class="nav-item"> 
+                  <a class="nav-link" href="#section-dates">Dates</a> 
+               </li> 
+               <li class="nav-item"> 
+                  <a class="nav-link" href="#section-organizers">Organization</a> 
+               </li> 
+               <!--
+               <li class="nav-item"> 
+                  <a class="nav-link" href="#section-accepted" id="navAccPapers">Accepted Papers</a> 
+               </li> 
+               -->
+               <li class="nav-item"> 
+                  <a class="nav-link" href="#section-contact" id="navNews">Contact</a> 
+               </li> 
+               <li class="nav-item"> 
+                  <a class="nav-link" href="#section-sponsors" id="navNews">Sponsors</a> 
+               </li> 
+               <li class="dropdown">
+                  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Past ETVIS <span class="caret"></span></a>
+                  <ul class="dropdown-menu">
+                     <li>
+                        <a href="https://etvis.visus.uni-stuttgart.de/ETVIS_2015.html" target="_blank">1st ETVIS 2015</a>
+                     </li>
+                     <li>
+                        <a href="http://www.profitippliga.de/etvis2016.php" target="_blank">2nd ETVIS 2016</a>
+                     </li>
+                     <li>
+                        <a href="https://etvis.visus.uni-stuttgart.de/etvis2018/etvis2018.html" target="_blank">3rd ETVIS 2018</a>
+                     </li>
+                     <li>
+                        <a href="https://etra.acm.org/2019/etvis.html" target="_blank">4th ETVIS 2019</a>
+                     </li>
+                     <li>
+                        <a href="https://etra.acm.org/2020/etvis.html" target="_blank">5th ETVIS 2020</a>
+                     </li>
+                     <li>
+                        <a href="https://etra.acm.org/2022/workshops/ETVIS2022/ETVIS2021_Webpage.html" target="_blank">6th ETVIS 2022</a>
+                     </li>
+                     <li>
+                        <a href="https://www.etvis-workshop.org/etvis-2023" target="_blank">7th ETVIS 2023</a>
+                     </li>
+                     <li>
+                        <a href="https://www.etvis-workshop.org/etvis-2024" target="_blank">8th ETVIS 2024</a>
+                     </li>
+                     <li>
+                        <a href="https://www.etvis-workshop.org/etvis-2025" target="_blank">9th ETVIS 2025</a>
+                     </li>
+                     <li>
+                        <a href="https://www.etvis-workshop.org/etvis-2026" target="_blank">10th ETVIS 2026</a>
+                     </li>
+                  </ul>
+               </li>
+            </ul> 
+         </div> 
+      </div> 
+   </nav>
+<!-- Navigation --> 
+
+   <!-- TEASER --> 
+   <div class="teaser-pamplona">
+         <img src="img/etvis-logo-wo-text.png" height="130" alt="ETVIS logo on the header" style="margin-top: 0em; margin-bottom: 0.5em; position: relative; z-index: 5; filter: drop-shadow(5px 5px 15px rgba(14, 33, 55, 0.5));">
+         <h1>ETVIS</h1> 
+         <h2>11<sup>th</sup> Workshop on Eye Tracking and Visualization</h2> 
+         <div class="text">
+            in conjunction with the
+            <a rel="noreferrer noopener" href="https://etra.acm.org/2027/" target="_blank">2027 ACM Symposium on Eye Tracking Research & Applications (ETRA)</a>, June 7&ndash;10, 2027, in Pamplona, Spain.
+         </div>
+   </div>
+   <!-- TEASER --> 
+
+   <!-- ROOT -->
+   <div class="container-fluid bg-2" style="margin-top: 1em; padding-top: 0;"> 
+      <!-- HEADER --> 
+      <div class="container-fluid bg-2"> 
+         <div style="margin-top: 0em; margin-bottom: 0em;"> 
+            <div class="alert alert-info" style="padding: 15px 5px 15px 5px">
+               <button type="button" class="close" data-dismiss="alert">&times;</button>
+               <span class="glyphicon glyphicon-bullhorn glyphicon-align-left" aria-hidden="true"></span> 
+               The <a href="#section-topics">call for papers</a> for ETVIS 2027 is open! Papers are due on <b>March 8, 2027</b> (see <a href="#section-dates">important dates</a>).
+            </div>
+            <!--
+            <div class="alert alert-info" style="padding: 15px 5px 15px 5px">
+               <button type="button" class="close" data-dismiss="alert">&times;</button>
+               <span class="glyphicon glyphicon-bullhorn glyphicon-align-left" aria-hidden="true"></span> 
+               We are excited to announce that <a href="" target="_blank">TBA</a> will be the <a href="#section-keynote">keynote speaker of ETVIS 2027!</a><br>
+            </div>
+            <div class="alert alert-info" style="padding: 15px 5px 15px 5px">
+               <button type="button" class="close" data-dismiss="alert">&times;</button>
+               The <a href="#section-program">ETVIS 2027 workshop program</a> is now online!
+            </div>
+            -->
+         </div>
+
+         <div class="text" style="margin: 0em 0 0em 0;">
+<b>About:</b> This workshop considers the intersection of eye tracking research with visualization, whether the contributions relate to eye tracking studies of visualizations, or vice versa, visualization techniques for eye tracking.  Technological advances in computer vision algorithms and sensor hardware have greatly reduced the implementational and financial costs of eye tracking.  Thus, it is unsurprising to witness a significant increase in its use as a research tool in fields beyond the traditional domains of biological vision, psychology, and neuroscience, in particular, in visualization and human-computer interaction research.  One of the key challenges lies in the analysis, interaction, and visualization of complex spatio-temporal datasets of gaze behavior, which is further complicated by complementary datasets such as semantic labels, user interactions and/or accompanying physiological sensor recordings. Ultimately, the research objective is to allow eye tracking data to be effectively interpreted in terms of the observer’s decision-making and cognitive processes.  To achieve this, it is necessary to draw upon our current understanding of gaze-behavior across various and related fields, from vision and cognition to visualization. All together eye tracking is an important field to be understood, be it in the sense of data analysis and visualization, interaction, or user-based evaluation of visualization.
+         </div> 
+      </div> 
+      <!-- HEADER --> 
+
+      <!-- WORKSHOP PROGRAM -->
+      <section id="section-program" class="bg-3 container-fluid" style="margin-top: 0em"> 
+         <h3>WORKSHOP PROGRAM</h3> 
+         <div class="row" style="margin-top: 1em;">
+            <div class="col-xs-12 col-sm-10 col-sm-offset-1" style="text-align: left;"> 
+               <div class="alert alert-warning" role="alert">
+                  <span class="glyphicon glyphicon-calendar glyphicon-align-left" aria-hidden="true"></span>
+                  ETVIS 2027 will take place during ETRA 2027 (June 7&ndash;10, 2027) in Pamplona, Spain.
+                  The exact date, room, and schedule will be announced here.
+               </div>
+            </div>
+            <div class="col-xs-12">
+               <span class="glyphicon glyphicon-hourglass glyphicon-align-left" aria-hidden="true"></span>
+                  More information about our program and exact schedule will follow soon 
+               <span class="glyphicon glyphicon-hourglass glyphicon-align-left" aria-hidden="true"></span>
+            </div>
+         </div>
+      </section>  
+      <!-- WORKSHOP PROGRAM -->
+
+      <!-- KEYNOTE --> 
+      <section id="section-keynote" class="container-fluid bg-2" style="margin-top: 1em"> 
+         <h3>KEYNOTE</h3> 
+         <hr class="sec-divider">
+         <div class="row" style="margin-top: 1em; margin-bottom: 2em;">
+            <div class="col-xs-12">
+               <span class="glyphicon glyphicon-hourglass glyphicon-align-left" aria-hidden="true"></span>
+                  The keynote speaker will be announced soon 
+               <span class="glyphicon glyphicon-hourglass glyphicon-align-left" aria-hidden="true"></span>
+            </div>
+         </div>
+      </section>
+      <!-- KEYNOTE --> 
+
+      <!-- TOPIC AREAS --> 
+      <section id="section-topics" class="container-fluid bg-2" style="margin-top: 0em"> 
+         <h3>Topics</h3> 
+         <hr class="sec-divider">
+         <div class="row" style="margin-top: 0em"> 
+            <div class="col-sm-12 text" style="margin-bottom: 1em;">
+               Manuscripts are solicited on the following topics with an emphasis on the relationship between eye tracking and visualization, either applying eye tracking to visualization or vice versa, applying visualization to eye tracking, including but not limited to the following: 
+            </div>
+            <div class="col-sm-12 text"> 
+               <ul class="list-unstyled topic-areas"> 
+                  <li> 
+                     <ul> 
+                        <li>
+                           <span>
+                              Visualization and visual analytics techniques for eye movement data
+                           </span>
+                        </li>
+                        <li>
+                           <span>
+                              Eye movement data analysis, visual data mining, aggregation, clustering, and metrics for eye movement data
+                           </span>
+                        </li>
+                        <li>
+                           <span>
+                              Eye movement data provenance, big eye movement data
+                           </span>
+                        </li>
+                        <li>
+                           <span>
+                              Uncertainty visualization of gaze data
+                           </span>
+                        </li>
+                        <li>
+                           <span>
+                              Standardized metrics for evaluating interactions with visualization
+                           </span>
+                        </li>
+                        <li>
+                           <span>
+                              Novel methods for eye tracking in challenging visualization scenarios
+                           </span>
+                        </li>
+                        <li>
+                           <span>
+                              Interactive annotation of gaze and stimulus data
+                           </span>
+                        </li>
+                        <li>
+                           <span>
+                              Systems for visual exploration of eye movement data
+                           </span>
+                        </li>
+                        <li>
+                           <span>
+                              Reports of eye tracking studies evaluating visualization or visual analytics
+                           </span>
+                        </li>
+                        <li>
+                           <span>
+                              Eye tracking in non-WIMP visualization environments, including mobile eye tracking (egocentric videos), mobile devices, virtual environments, extended reality, and large displays
+                           </span>
+                        </li>
+                        <li>
+                           <span>
+                              Eye tracking-based interaction techniques for visualization
+                           </span>
+                        </li>
+                        <li>
+                           <span>
+                              Interpreting eye movement scanpaths from the perspective of human cognitive architecture and perceptuo-motor expertise
+                           </span>
+                        </li>
+                        <li>
+                           <span>
+                              Perception in eye tracking studies
+                           </span>
+                        </li>
+                        <li>
+                           <span>
+                              Evaluation of cartographic and other spatial visualizations with eye tracking
+                           </span>
+                        </li>
+                        <li>
+                           <span>
+                              Inferences that can be drawn from gaze behavior
+                           </span>
+                        </li>
+                        <li>
+                           <span>
+                              Cognitive models for inferring user states from gaze behavior with visualizations
+                           </span>
+                        </li>
+                        <li>
+                           <span>
+                              Applications that rely on eye tracking as an adaptive input parameter
+                           </span>
+                        </li>
+                        <li>
+                           <span>
+                              Explainable artificial intelligence (XAI) with a focus on eye movement or visual attention data
+                           </span>
+                        </li>
+                        <li>
+                           <span style="color: crimson;">
+                              <b>NEW THIS YEAR:</b> Modeling synthetic users and simulated gaze behavior for visualization evaluation and applications
+                           </span>
+                        </li>
+                        <li>
+                           <span>
+                              Position/road map papers for ETVIS related topics
+                           </span>
+                        </li>
+                     </ul> 
+                  </li>
+               </ul> 
+            </div> 
+         </div> 
+      </section> 
+      <!-- TOPIC AREAS --> 
+
+      <!-- SUBMISSION --> 
+      <section id="section-submission" class="container-fluid bg-2" style="margin-top: 0em"> 
+         <h3>Submission</h3> 
+         <hr class="sec-divider">
+         <div class="row" style="margin-top: 1em"> 
+            <div class="col-sm-12 text">
+               <p>
+                  <b>Submission Process:</b>
+                  Authors are invited to submit original work complying with the <a href="https://etra.acm.org/2027/" target="_blank">ETRA format</a> (double-column ACM article template, between 4 and 8 pages, plus up to 2 additional pages for references).
+                  ETVIS uses the <a href="https://new.precisionconference.com/user/login?society=etra" target="_blank">Precision Conference System (PCS)</a> through ETRA 2027 to handle the submission and reviewing process. 
+                  <!--
+                  To submit, log in to PCS and select <em>Society=ETRA</em>, <em>Conference=ETRA 2027</em> and <em>Track=ETRA 2027 ETVIS</em>.
+                  -->
+               </p>
+               <p>
+                  <b>Paper Types:</b>
+                  Besides regular research papers, we also welcome position/road map papers about ETVIS related topics.
+                  In contrast to the regular research papers, this type should foster discussion and envision potential future directions for the research in our field.
+               </p>
+               <p>
+                  <b>Review Process:</b>
+                  All submissions will go through a single-phase double-blind review cycle with at least three reviewers from the international program committee of eye tracking and visualization experts.
+               </p>
+               <p>
+                  <b>Guidelines & Policies:</b>
+                  Please read and follow the <a href="https://www.acm.org/publications/policies/new-acm-policy-on-authorship" target="_blank">ACM Policy on Authorship</a> regarding the use of Generative AI tools and technologies in ACM published Work.
+                  Also ensure that the <a href="https://www.siggraph.org/learn/instructions-authors" target="_blank">Author Guidelines</a> (for SIG sponsored events [sigconf]) are met prior to submission.
+               </p>
+               <p>
+                  <b>Publishing:</b>
+                  All accepted papers will be published by ACM as part of the ETRA 2027 Workshop Proceedings (in ACM DL) and must be presented on site during the workshop.
+                  Since January 1, 2026, all ACM publications are 100% Open Access.
+                  Authors can publish either through the ACM Open institutional model or by paying Article Processing Charges (APCs).
+                  To find out whether an APC applies to your article, please consult the list of institutions participating in ACM Open and review the
+                  <a href="https://www.acm.org/publications/policies/policy-on-discretionary-open-access-apc-waivers" target="_blank">ACM Policy on APC Waivers for Financial Hardship</a>.
+               </p>
+            </div> 
+         </div> 
+      </section> 
+      <!-- SUBMISSION --> 
+
+      <!-- DATES --> 
+      <section id="section-dates" class="bg-2 container-fluid" style="margin-top: 0em"> 
+         <h3>Important Dates</h3> 
+         <h4>
+            <a href="https://www.timeanddate.com/time/zones/aoe" target="_blank" style="text-decoration:underline">(Time Zone AoE/Anywhere on Earth)</a>
+         </h4>
+         <hr class="sec-divider">
+         <table class="table tbl-1"> 
+            <thead> 
+               <tr> 
+                  <td class="col-sm-6 tbl-right border-hd td-h">
+                     <h3></h3>
+                  </td> 
+                  <td class="col-sm-3 tbl-right border-hd td-h">
+                     <h3></h3>
+                  </td> 
+               </tr> 
+            </thead> 
+            <tbody> 
+               <tr> 
+                  <td class="col-md-6 tbl-right border-cl">Paper Submission Due</td> 
+                  <td class="col-md-3 tbl-right border-cl"><b>Mar 08, 2027</b></td> 
+               </tr> 
+               <tr> 
+                  <td class="col-md-6 tbl-right border-cl">Notification</td> 
+                  <td class="col-md-3 tbl-right border-cl">Apr 02, 2027</td> 
+               </tr> 
+               <tr> 
+                  <td class="col-md-6 tbl-right border-cl">Camera Ready</td> 
+                  <td class="col-md-3 tbl-right border-cl">Apr 19, 2027</td> 
+               </tr> 
+               <tr> 
+                  <td class="col-md-6 tbl-right border-cl">Workshop</td> 
+                  <td class="col-md-3 tbl-right border-cl">TBA (during ETRA 2027, June 7&ndash;10, 2027)</td> 
+               </tr> 
+            </tbody> 
+         </table> 
+      </section> 
+      <!-- DATES -->
+
+      <!-- ORGANIZERS --> 
+      <section id="section-organizers" class="container-fluid bg-2" style="margin-top: 0em"> 
+         <div class="row" style="margin-top: 0em"> 
+            <div style="padding-bottom: 1.5em"> 
+               <h3>Organizers</h3> 
+               <hr>
+            </div> 
+            <div class="col-sm-6 orga" style="text-align: center; padding-bottom: 2em;"> 
+               <div class="row">
+                  <img src="img/yw.jpg" class="profile-pic" alt="Profile picture of Yao Wang"> 
+               </div>
+               <div class="row" style="margin-top: 20px;">
+                  <p class="title">Yao Wang</p> 
+                  <p>University of Stuttgart<br>Germany</p> 
+               </div>
+            </div> 
+            <div class="col-sm-6 orga" style="text-align: center; padding-bottom: 2em;"> 
+               <div class="row">
+                  <img src="img/mb.jpg" class="profile-pic" alt="Profile picture of Michael Burch"> 
+               </div>
+               <div class="row" style="margin-top: 20px;">
+                  <p class="title"><a rel="noreferrer noopener" href="https://www.fhgr.ch/en/persons/person/burch/" target="_blank">Michael Burch</a></p> 
+                  <p>University of Applied Sciences<br>Chur, Switzerland</p> 
+               </div>
+            </div> 
+         </div> 
+      </section> 
+      <!-- ORGANIZERS -->
+
+      <!-- PAPER CHAIRS --> 
+      <section class="container-fluid bg-2" style="margin-top: 0em"> 
+         <div class="row" style="margin-top: 0em"> 
+            <div style="padding-bottom: 1.5em"> 
+               <h3>Paper Chairs</h3> 
+               <hr>
+            </div> 
+            <div class="col-sm-4 orga" style="text-align: center; padding-bottom: 2em;"> 
+               <div class="row">
+                  <img src="img/sp.jpg" class="profile-pic" alt="Profile picture of Stanislav Popelka"> 
+               </div>
+               <div class="row" style="margin-top: 20px;">
+                  <p class="title"><a rel="noreferrer noopener" href="https://old.geoinformatics.upol.cz/en/member/stanislav_popelka" target="_blank">Stanislav Popelka</a></p> 
+                  <p>Palacký University Olomouc<br>Czech Republic</p> 
+               </div>
+            </div> 
+            <div class="col-sm-4 orga" style="text-align: center; padding-bottom: 2em;"> 
+               <div class="row">
+                  <img src="img/etvis-logo-wo-text.png" class="profile-pic" alt="Profile picture of Danqing Shi"> 
+               </div>
+               <div class="row" style="margin-top: 20px;">
+                  <p class="title">Danqing Shi</p> 
+                  <p>Lund University<br>Sweden</p> 
+               </div>
+            </div> 
+            <div class="col-sm-4 orga" style="text-align: center; padding-bottom: 2em;"> 
+               <div class="row">
+                  <img src="img/etvis-logo-wo-text.png" class="profile-pic" alt="Profile picture of Sungbok Shin"> 
+               </div>
+               <div class="row" style="margin-top: 20px;">
+                  <p class="title">Sungbok Shin</p> 
+                  <p>Sogang University<br>South Korea</p> 
+               </div>
+            </div> 
+         </div> 
+      </section> 
+      <!-- PAPER CHAIRS -->
+
+      <!-- STEERING --> 
+      <section class="container-fluid bg-2" style="margin-top: 0em"> 
+         <div class="row" style="margin-top: 0em"> 
+            <div style="padding-bottom: 1.5em"> 
+               <h3>Steering Committee</h3> 
+               <hr>
+            </div> 
+            <div class="col-sm-6 orga" style="text-align: center; padding-bottom: 2em;"> 
+               <div class="row">
+                  <img src="img/mb.jpg" class="profile-pic" alt="Profile picture of Michael Burch"> 
+               </div>
+               <div class="row" style="margin-top: 20px;">
+                  <p class="title"><a rel="noreferrer noopener" href="https://www.fhgr.ch/en/persons/person/burch/" target="_blank">Michael Burch</a></p> 
+                  <p>University of Applied Sciences<br>Chur, Switzerland</p> 
+               </div>
+            </div> 
+            <div class="col-sm-6 orga" style="text-align: center; padding-bottom: 2em;"> 
+               <div class="row">
+                  <img src="img/dw.jpg" class="profile-pic" alt="Profile picture of Daniel Weiskopf"> 
+               </div>
+               <div class="row" style="margin-top: 20px;">
+                  <p class="title"><a rel="noreferrer noopener" href="https://www.vis.uni-stuttgart.de/en/institute/team/Weiskopf/" target="_blank">Daniel Weiskopf</a></p> 
+                  <p>University of Stuttgart<br>Germany</p> 
+               </div>
+            </div> 
+         </div> 
+         <div class="row" style="margin-top: 0em"> 
+            <div class="col-sm-12 orga" style="text-align: center; padding-bottom: 2em;"> 
+               <div class="row">
+                  <img src="img/lc.jpg" class="profile-pic" alt="Profile picture of Lewis Chuang"> 
+               </div>
+               <div class="row" style="margin-top: 20px;">
+                  <p class="title"><a rel="noreferrer noopener" href="https://www.tu-chemnitz.de/phil/imf/mut/prof.php.en" target="_blank">Lewis Chuang</a></p> 
+                  <p>Chemnitz University of Technology<br>Germany</p> 
+               </div>
+            </div> 
+         </div>
+      </section> 
+      <!-- STEERING --> 
+
+      <!-- MEDIA CHAIR --> 
+      <div class="container-fluid bg-2" style="margin-top: 0em"> 
+         <div class="row" style="margin-top: 0em"> 
+            <div style="padding-bottom: 1.5em"> 
+               <h3>Media Chair</h3> 
+               <hr>
+            </div> 
+            <div class="col-sm-12 orga" style="text-align: center; padding-bottom: 2em;"> 
+               <div class="row">
+                  <img src="img/mk.jpg" class="profile-pic" alt="Profile picture of Maurice Koch"> 
+               </div>
+               <div class="row" style="margin-top: 20px;">
+                  <p class="title"><a rel="noreferrer noopener" href="https://www.visus.uni-stuttgart.de/en/institute/team/Koch-00016/" target="_blank">Maurice Koch</a></p> 
+                  <p>University of Stuttgart<br>Germany</p> 
+               </div>
+            </div> 
+         </div> 
+      </div>  
+      <!-- MEDIA CHAIR --> 
+
+      <!-- IPCs (hidden for now)
+      <div class="container-fluid bg-2" style="margin-top: 0em">
+         <div class="row" style="margin-top: 0em">
+            <div style="padding-bottom: 0em">
+               <h3>IPC</h3>
+               <hr class="sec-divider">
+            </div>
+            <div class="col-sm-12 orga-2">
+               <div class="col-sm-5 col-sm-offset-2 orga">
+                  <p class="title">Natalia Andrienko</p>
+                  <p>Fraunhofer IAIS<br>Germany</p>
+               </div>
+               <div class="col-sm-5 orga">
+                  <p class="title">Fabian Beck</p>
+                  <p>University of Bamberg<br>Germany</p>
+               </div>
+            </div>
+
+            <div class="col-sm-12 orga-2">
+               <div class="col-sm-5 col-sm-offset-2 orga">
+                  <p class="title">Tanja Blascheck</p>
+                  <p>University of Stuttgart<br>Germany</p>
+               </div>
+               <div class="col-sm-5 orga">
+                  <p class="title">Kun-Ting Chen</p>
+                  <p>University of Adelaide<br>Australia</p>
+               </div>
+            </div>
+
+            <div class="col-sm-12 orga-2">
+               <div class="col-sm-5 col-sm-offset-2 orga">
+                  <p class="title">Cristina Conati</p>
+                  <p>University of British Columbia<br>Canada</p>
+               </div>
+               <div class="col-sm-5 orga">
+                  <p class="title">Carsten Görg</p>
+                  <p>University of Colorado<br>United States</p>
+               </div>
+            </div>
+
+            <div class="col-sm-12 orga-2">
+               <div class="col-sm-5 col-sm-offset-2 orga">
+                  <p class="title">Christophe Hurter</p>
+                  <p>ENAC<br>France</p>
+               </div>
+               <div class="col-sm-5 orga">
+                  <p class="title">Andrei Jalba</p>
+                  <p>Eindhoven University of Technology<br>Netherlands</p>
+               </div>
+            </div>
+
+            <div class="col-sm-12 orga-2">
+               <div class="col-sm-5 col-sm-offset-2 orga">
+                  <p class="title">Yue Jiang</p>
+                  <p>University of Utah<br>United States</p>
+               </div>
+               <div class="col-sm-5 orga">
+                  <p class="title">Peter Kiefer</p>
+                  <p>ETH Zurich<br>Switzerland</p>
+               </div>
+            </div>
+
+            <div class="col-sm-12 orga-2">
+               <div class="col-sm-5 col-sm-offset-2 orga">
+                  <p class="title">Karsten Klein</p>
+                  <p>University of Konstanz<br>Germany</p>
+               </div>
+               <div class="col-sm-5 orga">
+                  <p class="title">Simone Kriglstein</p>
+                  <p>Vienna University of Technology<br>Austria</p>
+               </div>
+            </div>
+
+            <div class="col-sm-12 orga-2">
+               <div class="col-sm-5 col-sm-offset-2 orga">
+                  <p class="title">Michael Krone</p>
+                  <p>HFT Stuttgart<br>Germany</p>
+               </div>
+               <div class="col-sm-5 orga">
+                  <p class="title">Ayush Kumar</p>
+                  <p>Stony Brook University<br>United States</p>
+               </div>
+            </div>
+
+            <div class="col-sm-12 orga-2">
+               <div class="col-sm-5 col-sm-offset-2 orga">
+                  <p class="title">Kuno Kurzhals</p>
+                  <p>University of Stuttgart<br>Germany</p>
+               </div>
+               <div class="col-sm-5 orga">
+                  <p class="title">Steffen Lohmann</p>
+                  <p>Fraunhofer IAIS<br>Germany</p>
+               </div>
+            </div>
+
+            <div class="col-sm-12 orga-2">
+               <div class="col-sm-5 col-sm-offset-2 orga">
+                  <p class="title">Michael McGuffin</p>
+                  <p>University of Montreal<br>Canada</p>
+               </div>
+               <div class="col-sm-5 orga">
+                  <p class="title">Thies Pfeiffer</p>
+                  <p>Hochschule Emden-Leer<br>Germany</p>
+               </div>
+            </div>
+
+            <div class="col-sm-12 orga-2">
+               <div class="col-sm-5 col-sm-offset-2 orga">
+                  <p class="title">Bastian Pfleging</p>
+                  <p>LMU Munich<br>Germany</p>
+               </div>
+               <div class="col-sm-5 orga">
+                  <p class="title">Michael Raschke</p>
+                  <p>Blickshift GmbH<br>Germany</p>
+               </div>
+            </div>
+
+            <div class="col-sm-12 orga-2">
+               <div class="col-sm-5 col-sm-offset-2 orga">
+                  <p class="title">Tobias Schreck</p>
+                  <p>Graz University of Technology<br>Austria</p>
+               </div>
+               <div class="col-sm-5 orga">
+                  <p class="title">Michael Sedlmair</p>
+                  <p>TU Darmstadt<br>Germany</p>
+               </div>
+            </div>
+
+            <div class="col-sm-12 orga-2">
+               <div class="col-sm-5 col-sm-offset-2 orga">
+                  <p class="title">Arran Zeyu Wang</p>
+                  <p>University of North Carolina at Chapel Hill<br>United States</p>
+               </div>
+               <div class="col-sm-5 orga">
+                  <p class="title">Huub van de Wetering</p>
+                  <p>Eindhoven University of Technology<br>Netherlands</p>
+               </div>
+            </div>
+
+            <div class="col-sm-12 orga-2">
+               <div class="col-sm-5 col-sm-offset-2 orga">
+                  <p class="title">Cindy Xiong Bearfield</p>
+                  <p>Georgia Institute of Technology<br>United States</p>
+               </div>
+            </div>
+         </div>
+      </div>
+      -->
+      <!-- IPCS -->
+
+      <!-- CONTACT US --> 
+      <section id="section-contact" class="container-fluid bg-2" style="margin-top: 0em; margin-bottom: 0em;"> 
+         <h3>CONTACT US</h3> 
+         <hr class="sec-divider">
+         <div class="row"> 
+            <div class="col-sm-12 text" style="text-align:center;">For any queries, feel free to contact us at <a href="mailto:etvis.workshop@gmail.com">etvis.workshop@gmail.com</a><br></div>
+         </div> 
+      </section> 
+      <!-- CONTACT US --> 
+
+      <!-- SPONSORS  --> 
+      <section id="section-sponsors" class="container-fluid bg-2" style="margin-top: 0em; margin-bottom: 0em;"> 
+         <h3>SPONSORS</h3> 
+         <hr class="sec-divider">
+         <a rel="noreferrer noopener" href="https://www.sfbtrr161.de/" target="_blank">
+         <img src="img/sfbtrr161_logo.png" style="width: 50%; height: auto; max-width: 300px;" />
+         </a>
+      </section>
+      <!-- SPONSORS --> 
+
+   </div>
+   <!-- ROOT -->
+
+   <footer>
+      <div>
+      This website is hosted on <a href="https://github.com/etvis/etvis.github.io" target="_blank">GitHub</a>. <br>
+      Icons from <a href="https://www.glyphicons.com/" target="_blank" rel="noreferrer noopener">Glyphicon Halflings</a>.
+      </div>
+   </footer>
+   </body>
+</html>

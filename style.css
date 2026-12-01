@@ -168,7 +168,8 @@ h4 {
 
 /* */
 
-.teaser-marrakesh h1 {
+.teaser-marrakesh h1,
+.teaser-pamplona h1 {
     font-family: "REM", serif;
     
     color: whitesmoke;
@@ -183,7 +184,8 @@ h4 {
     z-index: 5;
 }
 
-.teaser-marrakesh h2 {
+.teaser-marrakesh h2,
+.teaser-pamplona h2 {
     font-family: "REM", serif;
     color: whitesmoke;
     font-size: calc(1.5rem + 0.4vw);
@@ -197,7 +199,8 @@ h4 {
     z-index: 5;
 }
 
-.teaser-marrakesh .text {
+.teaser-marrakesh .text,
+.teaser-pamplona .text {
     font-family: "REM", serif;
     color: beige;
     font-size: min(calc(1.0rem + 0.4vw), 20px);
@@ -214,12 +217,14 @@ h4 {
     margin-top: 0.5em;
 }
 
-.teaser-marrakesh .text a {
+.teaser-marrakesh .text a,
+.teaser-pamplona .text a {
     color: beige;
     text-decoration: underline;
 }
 
-.teaser-marrakesh .text a:hover {
+.teaser-marrakesh .text a:hover,
+.teaser-pamplona .text a:hover {
     color: lightskyblue;
     text-decoration: none;
     font-weight: 300;
@@ -471,6 +476,37 @@ h4 {
     pointer-events: none;
 }
 
+/* ETVIS 2027 - Pamplona */
+.teaser-pamplona {
+    background: linear-gradient(90deg, rgba(120, 18, 32, 1) 0%, rgb(178, 34, 52) 50%, rgba(120, 18, 32, 1) 100%);
+    position: relative;
+    z-index: 0;
+    overflow: hidden;
+    padding-top: 6em;
+    padding-bottom: 2.5em;
+}
+
+.teaser-pamplona::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    -webkit-box-shadow: inset 0 0 50px 3px rgba(0, 0, 0, 0.5);
+    box-shadow: inset 0 0 50px 3px rgba(0, 0, 0, 0.5);
+    z-index: 3;
+    pointer-events: none;
+}
+
+.teaser-pamplona .text {
+    background-color: rgba(45, 10, 15, 0.45);
+}
+
+.teaser-pamplona .text a:hover {
+    color: #ffd27f;
+}
+
 /* Mobile-optimized program list */
 @media (max-width: 768px) {
     .tbl-right ul {
@@ -485,7 +521,8 @@ h4 {
     .teaser-marrakesh::after {
         background-image: url("");
     }
-    .teaser-marrakesh .text {
+    .teaser-marrakesh .text,
+    .teaser-pamplona .text {
         font-family: "REM", serif;
         color: beige;
         font-size: min(calc(1.0rem + 0.4vw), 20px);
