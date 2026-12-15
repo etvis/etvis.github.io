@@ -476,37 +476,6 @@ h4 {
     pointer-events: none;
 }
 
-/* ETVIS 2027 - Pamplona */
-.teaser-pamplona {
-    background: linear-gradient(90deg, rgba(120, 18, 32, 1) 0%, rgb(178, 34, 52) 50%, rgba(120, 18, 32, 1) 100%);
-    position: relative;
-    z-index: 0;
-    overflow: hidden;
-    padding-top: 6em;
-    padding-bottom: 2.5em;
-}
-
-.teaser-pamplona::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    -webkit-box-shadow: inset 0 0 50px 3px rgba(0, 0, 0, 0.5);
-    box-shadow: inset 0 0 50px 3px rgba(0, 0, 0, 0.5);
-    z-index: 3;
-    pointer-events: none;
-}
-
-.teaser-pamplona .text {
-    background-color: rgba(45, 10, 15, 0.45);
-}
-
-.teaser-pamplona .text a:hover {
-    color: #ffd27f;
-}
-
 /* Mobile-optimized program list */
 @media (max-width: 768px) {
     .tbl-right ul {
@@ -540,9 +509,97 @@ h4 {
     }
 }
 
+/* ETVIS 2027 - Pamplona */
+/* Paper look: fine grain (SVG noise) + soft light falloff over the beige base */
+.teaser-pamplona {
+    position: relative;
+    z-index: 0;
+    overflow: hidden;
+    background-color: #F1E7D8;
+    background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.36 0 0 0 0 0.25 0 0 0 0 0.15 0 0 0 0.45 -0.16'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"),
+        radial-gradient(ellipse 60% 70% at 50% 40%, rgba(255, 251, 243, 0.6) 0%, rgba(255, 251, 243, 0) 100%),
+        radial-gradient(ellipse at 50% 45%, rgba(140, 95, 55, 0) 55%, rgba(140, 95, 55, 0.14) 100%);
+    padding-top: 9.5em;
+    padding-bottom: 2.5em;
+}
+
+.teaser-pamplona h1,
+.teaser-pamplona h2 {
+    color: #000;
+}
+
+.teaser-pamplona h1 {
+    font-weight: 500;
+    letter-spacing: 0.1em;
+}
+
+.teaser-pamplona h2 {
+    text-transform: none;
+}
+
+/* Bull watermarks flanking the logo, both facing the center */
+.pamplona-hero {
+    position: relative;
+}
+
+.pamplona-hero::before,
+.pamplona-hero::after {
+    content: "";
+    position: absolute;
+    top: -70px;
+    width: 285px;
+    height: 274px;
+    /* bull-brown.png is bull.png recolored to #8C5F37 (warm brown) */
+    background: url("img/bull-brown.png") no-repeat center / contain;
+    opacity: 0.18;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.pamplona-hero::before {
+    right: calc(50% + 95px);
+    transform: scaleX(-1);
+}
+
+.pamplona-hero::after {
+    left: calc(50% + 95px);
+}
+
+.teaser-pamplona .text {
+    color: #4A2A20;
+    background-color: transparent;
+    font-weight: 300;
+}
+
+/* Override the global break-all on links so the ETRA link wraps between words */
+.teaser-pamplona .text a {
+    color: #A33A29;
+    word-break: normal;
+    overflow-wrap: break-word;
+}
+
+.teaser-pamplona .text a:hover {
+    color: #7F2B1A;
+}
+
+@media (max-width: 800px) {
+    .pamplona-hero::before,
+    .pamplona-hero::after {
+        top: -40px;
+        width: 222px;
+        height: 213px;
+    }
+}
+
+@media (max-width: 640px) {
+    .pamplona-hero::before,
+    .pamplona-hero::after {
+        display: none;
+    }
+}
+
 /* */
-
-
 
 .teaser-tokyo:before {
     content: "";
