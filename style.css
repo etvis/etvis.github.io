@@ -870,6 +870,16 @@ a:hover {
     border-bottom-color: #A98A0E;
 }
 
+/* ETVIS 2027 dates table: teaser palette instead of dark yellow */
+.tbl-pamplona > thead > tr > td.border-hd {
+    border-bottom-color: #A33A29;
+}
+
+.tbl-pamplona > tbody > tr > td.border-cl {
+    border-top-color: #E2D2BC;
+    border-bottom-color: #E2D2BC;
+}
+
 .parallax-img {
     position: relative;
     width: 35%;
