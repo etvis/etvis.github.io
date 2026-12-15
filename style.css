@@ -588,15 +588,9 @@ h4 {
     color: #7F2B1A;
 }
 
-/* Smaller bulls on narrow screens */
+/* Hide the bulls where two full-size bulls no longer fit beside the logo.
+   They keep one size, so they always sit the same way next to the logo. */
 @media (max-width: 800px) {
-    .pamplona-hero {
-        --bull-size: 163px;
-        --bull-top: -28px;
-    }
-}
-
-@media (max-width: 640px) {
     .pamplona-hero::before,
     .pamplona-hero::after {
         display: none;
