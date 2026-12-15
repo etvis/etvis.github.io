@@ -538,32 +538,40 @@ h4 {
     text-transform: none;
 }
 
-/* Bull watermarks flanking the logo, both facing the center */
+/* Bull watermarks flanking the logo, both facing the center.
+   Tweak the bulls here: */
 .pamplona-hero {
     position: relative;
+    --bull-size: 225px;      /* height of a bull; the width follows automatically */
+    --bull-tilt: 10deg;      /* extra rotation that lifts the head toward the logo */
+    --bull-gap: 100px;        /* distance from the page center to each bull */
+    --bull-top: -50px;       /* vertical position (more negative = higher) */
+    --bull-opacity: 0.18;    /* watermark strength */
 }
 
 .pamplona-hero::before,
 .pamplona-hero::after {
     content: "";
     position: absolute;
-    top: -75px;
-    width: 270px;
-    height: 260px;
-    /* bull-brown.png is bull.png recolored to #8C5F37 (warm brown) */
+    top: var(--bull-top);
+    height: var(--bull-size);
+    aspect-ratio: 895 / 728; /* proportions of bull-brown.png */
+    /* bull-brown.png is bull-generated.png recolored to #8C5F37 (warm brown) */
     background: url("img/bull-brown.png") no-repeat center / contain;
-    opacity: 0.18;
+    opacity: var(--bull-opacity);
     z-index: 1;
     pointer-events: none;
 }
 
 .pamplona-hero::before {
-    right: calc(50% + 95px);
-    transform: scaleX(-1);
+    right: calc(50% + var(--bull-gap));
+    /* mirrored so it faces the logo */
+    transform: scaleX(-1) rotate(var(--bull-tilt));
 }
 
 .pamplona-hero::after {
-    left: calc(50% + 95px);
+    left: calc(50% + var(--bull-gap));
+    transform: rotate(var(--bull-tilt));
 }
 
 .teaser-pamplona .text {
@@ -580,12 +588,11 @@ h4 {
     color: #7F2B1A;
 }
 
+/* Smaller bulls on narrow screens */
 @media (max-width: 800px) {
-    .pamplona-hero::before,
-    .pamplona-hero::after {
-        top: -40px;
-        width: 222px;
-        height: 213px;
+    .pamplona-hero {
+        --bull-size: 163px;
+        --bull-top: -28px;
     }
 }
 
