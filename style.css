@@ -547,9 +547,9 @@ h4 {
 .pamplona-hero::after {
     content: "";
     position: absolute;
-    top: -70px;
-    width: 285px;
-    height: 274px;
+    top: -75px;
+    width: 270px;
+    height: 260px;
     /* bull-brown.png is bull.png recolored to #8C5F37 (warm brown) */
     background: url("img/bull-brown.png") no-repeat center / contain;
     opacity: 0.18;
