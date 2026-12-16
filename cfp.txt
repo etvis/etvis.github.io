@@ -46,10 +46,6 @@ The subsidized cost will be:
 ● $500 APC for ACM/SIG members
 ● $750 for non-members
 
-This represents a 29% discount off current APC list pricing, funded directly by ACM.
-Authors are encouraged to help advocate for their institutions to join ACM Open during this transition period.
-2027 will be the final year of this subsidy. In the future, APC pricing will be based on the actual cost of publishing and hosting articles in the ACM Digital Library.
-
 ______
 SCOPE
 ______
