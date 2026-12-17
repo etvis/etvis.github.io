@@ -31,9 +31,9 @@ _________________________________________
 
 All accepted papers will be published by ACM.
 
-________________________
+_______________
 ACM OPEN ACCESS
-________________________
+_______________
 Since January 1, 2026, all ACM publications are 100% Open Access.
 Authors can publish either through the ACM Open institutional model or by paying Article Processing Charges (APCs).
 To find out whether an APC applies to your article, please consult the list of institutions participating in ACM Open
@@ -46,9 +46,9 @@ The subsidized cost will be:
 ● $500 APC for ACM/SIG members
 ● $750 for non-members
 
-______
+_____
 SCOPE
-______
+_____
 Broadly, this workshop considers the intersection of eye tracking research with visualization, whether the contributions relate to eye tracking studies of visualizations, or vice versa, visualization techniques for eye tracking.
 Technological advances in computer vision algorithms and sensor hardware have greatly reduced the implementational and financial costs of eye tracking.
 Thus, it is unsurprising to witness a significant increase in its use as a research tool in fields beyond the traditional domains of biological vision,
@@ -59,9 +59,9 @@ Ultimately, the research objective is to allow eye tracking data to be effective
 To achieve this, it is necessary to draw upon our current understanding of gaze-behavior across various and related fields, from vision and cognition to visualization.
 Altogether, eye tracking is an important field to be understood, be it in the sense of data analysis and visualization, interaction, or user-based evaluation of visualization.
 
-_______
+______
 TOPICS
-_______
+______
 Manuscripts are solicited on the following topics with an emphasis on the relationship between eye tracking and visualization, either applying eye tracking to visualization
 or vice versa, applying visualization to eye tracking, including but not limited to the following:
 
@@ -86,9 +86,9 @@ or vice versa, applying visualization to eye tracking, including but not limited
 •   NEW THIS YEAR: Modeling synthetic users and simulated gaze behavior for visualization evaluation and applications
 •   Position/road map papers for ETVIS related topics
 
-____________
+___________
 SUBMISSIONS
-____________
+___________
 Authors are invited to submit original work complying with the ETRA format (double-column ACM article template, between 4 and 8 pages, plus up to 2 additional pages for references, max. 150 words abstract): https://etra.acm.org/2027/submissionprocess.html
 The correct template for submission is double-column LaTeX (using the "{sigconf,review,anonymous}" style available in the ACM template). Please use the "author year" citation and reference format.
 ETVIS uses the Precision Conference System (PCS) through ETRA 2027 to handle the submission and reviewing process: https://new.precisionconference.com/user/login?society=etra
@@ -123,9 +123,9 @@ __________________
 ● Daniel Weiskopf, University of Stuttgart, Germany
 ● Lewis Chuang, Chemnitz University of Technology, Germany
 
-____________
+___________
 MEDIA CHAIR
-____________
+___________
 ● Maurice Koch, University of Stuttgart, Germany
 
 For any queries, please contact us at etvis.workshop@gmail.com
