@@ -13,12 +13,12 @@ Yao Wang (University of Stuttgart, Germany)
 Michael Burch (University of Applied Sciences, Chur, Switzerland)
 
 **************************************************************************
-            Eleventh Workshop on Eye Tracking and Visualization (ETVIS 2027)
-            June 7th - June 10th, 2027, Pamplona - Spain
-            in conjunction with ACM ETRA 2027
-            https://etra.acm.org/2027/
+Eleventh Workshop on Eye Tracking and Visualization (ETVIS 2027)
+June 7th - June 10th, 2027, Pamplona - Spain
+in conjunction with ACM ETRA 2027
+https://etra.acm.org/2027/
 **************************************************************************
-            Contact: etvis.workshop@gmail.com
+Contact: etvis.workshop@gmail.com
 **************************************************************************
 
 _________________________________________
