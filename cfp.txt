@@ -89,7 +89,7 @@ or vice versa, applying visualization to eye tracking, including but not limited
 ____________
 SUBMISSIONS
 ____________
-Authors are invited to submit original work complying with the ETRA SHORT PAPER format (between 4 and 8 pages in double-column format, plus up to 2 additional pages for references, max. 150 words abstract).
+Authors are invited to submit original work complying with the ETRA format (between 4 and 8 pages in double-column format, plus up to 2 additional pages for references, max. 150 words abstract).
 The correct template for submission is double-column LaTeX (using the "{sigconf,review,anonymous}" style available in the ACM template). Please use the "author year" citation and reference format.
 ETVIS uses the Precision Conference System (PCS) through ETRA 2027 to handle the submission and reviewing process: https://new.precisionconference.com/user/login?society=etra
 
